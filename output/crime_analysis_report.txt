@@ -1,0 +1,16 @@
+CRIMEWATCH ANALYSIS REPORT\n===========================\nGenerated on: 08-12-2026 09:03\n\n1. GENERAL STATISTICS\ntotal_records: 249\nmean_response_time: 60.86\nmedian_response_time: 57.0\nstandard_deviation: 33.82\nminimum_response_time: 5\nmaximum_response_time: 120\n\n2. CRIME FREQUENCY\ncrime_type
+Vandalism    55
+Fraud        52
+Assault      52
+Theft        49
+Burglary     40
+Unknown       1\n\n3. CITY FREQUENCY\ncity
+Delhi        58
+Kolkata      53
+Bengaluru    50
+Mumbai       46
+Chennai      41
+Unknown       1\n\n4. SEVERITY DISTRIBUTION\nseverity
+High      92
+Medium    86
+Low       71
